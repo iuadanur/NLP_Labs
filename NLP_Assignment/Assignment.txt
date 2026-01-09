@@ -1,0 +1,14 @@
+Assignment: My Grader
+Overview
+Analyze student answers about Newton's light experiment.
+
+Tasks
+Generate up to 5 summarized answers from student responses using methods like LSTM.
+Grade the responses based on your generated answers, maintaining the order.
+Consider preprocessing and spell correction for improved results.
+
+What to Return
+Submit a Jupyter notebook detailing your steps, rationale, and output. Feel free to include other creative approaches for comparison.
+
+Good Luck!
+
